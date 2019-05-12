@@ -5,5 +5,5 @@ User: vincenzolako@gmail.com
 Pws: Project!
 
 AWS RDS MySql DB
-Master username = admin
-Master password: o96OaMGOGuIpazr4HZxr
+Master username = db_admin
+Master password: 5wyFqedeOgRbiBNtrEIL
