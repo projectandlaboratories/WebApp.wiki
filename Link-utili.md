@@ -1,6 +1,11 @@
 * VNC
 https://www.raspberrypi.org/documentation/remote-access/vnc/
 
+* MQTT in Java <br/>
+  * https://www.cloudmqtt.com/docs/java.html<br/>
+  * https://www.eclipse.org/paho/clients/java/<br/>
+
+
 * ALEXA FOR RASBERRY <br/>
   * https://developer.amazon.com/it/docs/alexa-voice-service/required-hardware.html<br/>
   * https://medium.com/@rohitsharmacr/alexa-skill-with-java-how-to-build-your-first-alexa-skill-in-20-minutes-with-java-db9642dc0f01<br/>
