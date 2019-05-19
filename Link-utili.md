@@ -5,6 +5,8 @@ https://www.raspberrypi.org/documentation/remote-access/vnc/
   * https://www.cloudmqtt.com/docs/java.html<br/>
   * https://www.eclipse.org/paho/clients/java/<br/>
 
+* MQTT broker on raspberry<br/>
+https://diyprojects.io/mqtt-mosquitto-communicating-connected-objects-iot/#.XOFynsgzbIU<br/>
 
 * ALEXA FOR RASBERRY <br/>
   * https://developer.amazon.com/it/docs/alexa-voice-service/required-hardware.html<br/>
