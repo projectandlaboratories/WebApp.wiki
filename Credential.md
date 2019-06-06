@@ -2,7 +2,7 @@ VNC s251211 group_20<br>
 
 AWS Web Services<br>
 User: vincenzolako@gmail.com<br>
-Pws: projectpwd<br>
+Pws: projectpwd
 
 <br><br>
 
