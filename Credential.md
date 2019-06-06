@@ -6,6 +6,20 @@ Pws: projectpwd
 
 <br>
 
+DB Su Raspberry Vincenzo <br>
+nome db = prova <br>
+user = provauser <br>
+password = password <br>
+
+<br>
+
+DB Su Raspberry Prof<br>
+nome db = <br>
+user = <br>
+password = <br>
+
+<br>
+
 AWS RDS MySql DB:<br>
 Master username = db_admin<br>
 Master password: 5wyFqedeOgRbiBNtrEIL<br>
