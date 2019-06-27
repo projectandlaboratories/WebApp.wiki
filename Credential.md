@@ -1,6 +1,6 @@
 MQTT prof<br>
 User: PL19-20<br>
-Pws: PL19-20-xh<br>
+Pws: projectpwd<br>
 
 VNC s251211 group_20<br>
 
